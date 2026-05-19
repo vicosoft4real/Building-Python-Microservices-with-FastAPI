@@ -4,7 +4,7 @@ colorama==0.4.5
 dependency-injector==4.39.1
 fastapi==0.78.0
 h11==0.13.0
-idna==3.3
+idna==3.15
 lagom==1.7.1
 pydantic==1.9.1
 python-multipart==0.0.5
